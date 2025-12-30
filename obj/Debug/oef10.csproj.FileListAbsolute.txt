@@ -1,0 +1,8 @@
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\bin\Debug\oef10.exe.config
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\bin\Debug\oef10.exe
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\bin\Debug\oef10.pdb
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\obj\Debug\oef10.csproj.AssemblyReference.cache
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\obj\Debug\oef10.csproj.CoreCompileInputs.cache
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\obj\Debug\oef10.exe
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\obj\Debug\oef10.pdb
+C:\Users\anwar.hachoum\OneDrive - HAST Katholiek Onderwijs\2025-2026\softwareontw en programeertalen\sterren\oef10\obj\Debug\oef10.exe.config
